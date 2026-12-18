@@ -1,6 +1,6 @@
 {
   "username": "disha1202",
-  "generated_at": "2026-12-17 09:02 UTC",
+  "generated_at": "2026-12-18 08:59 UTC",
   "profile": {
     "name": "Disha Talreja",
     "login": "disha1202",
@@ -1023,14 +1023,14 @@
           ]
         },
         {
-          "name": "hotwax",
+          "name": "hotwaxcommerce",
           "merged": 2,
           "closed": 0,
           "items": [
             {
               "number": 4,
               "title": "Jan2023",
-              "url": "https://github.com/hotwax/dxp-knowledgebase/pull/4",
+              "url": "https://github.com/hotwaxcommerce/dxp-knowledgebase/pull/4",
               "state": "Merged",
               "created_at": "2023-01-16",
               "merged_at": "2023-01-16",
@@ -1039,7 +1039,7 @@
             {
               "number": 3,
               "title": "Added app release info in jan 2023 plan",
-              "url": "https://github.com/hotwax/dxp-knowledgebase/pull/3",
+              "url": "https://github.com/hotwaxcommerce/dxp-knowledgebase/pull/3",
               "state": "Merged",
               "created_at": "2023-01-16",
               "merged_at": "2023-01-16",
@@ -1570,14 +1570,14 @@
           ]
         },
         {
-          "name": "hotwax",
+          "name": "hotwaxcommerce",
           "merged": 0,
           "closed": 0,
           "items": [
             {
               "number": 2,
               "title": "Document the usage of vue-barcode-reader",
-              "url": "https://github.com/hotwax/dxp-knowledgebase/issues/2",
+              "url": "https://github.com/hotwaxcommerce/dxp-knowledgebase/issues/2",
               "state": "Open",
               "created_at": "2022-11-14",
               "merged_at": null,
@@ -1586,7 +1586,7 @@
             {
               "number": 1,
               "title": "Document the usage of papa parse library for parsing csv files",
-              "url": "https://github.com/hotwax/dxp-knowledgebase/issues/1",
+              "url": "https://github.com/hotwaxcommerce/dxp-knowledgebase/issues/1",
               "state": "Open",
               "created_at": "2022-11-14",
               "merged_at": null,
